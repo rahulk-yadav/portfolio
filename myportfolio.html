@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rahul Kumar Yadav</title>
+<meta name="description" content="Personal portfolio of Rahul Kumar Yadav, a .NET and Angular full-stack developer based in Hyderabad, India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: left-aligned editorial grid, numbered sections, one green accent. */
+:root{--bg:#f3f5f2;--surface:#ffffff;--ink:#16211c;--muted:#5b6a62;--line:#d9dfda;--accent:#0b7a58;--accent-ink:#ffffff;
+--display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1512;--surface:#171f1b;--ink:#e8eee9;--muted:#9aaaa1;--line:#27322c;--accent:#4fd3a3;--accent-ink:#0b1410;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1512;--surface:#171f1b;--ink:#e8eee9;--muted:#9aaaa1;--line:#27322c;--accent:#4fd3a3;--accent-ink:#0b1410;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body)}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.1}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+.logo{font-family:var(--mono);font-weight:500;text-decoration:none}
+.logo span{color:var(--accent)}
+.top nav{display:flex;gap:20px;font-size:15px;flex-wrap:wrap}
+.top nav a{text-decoration:none;color:var(--muted)}
+.top nav a:hover{color:var(--ink)}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top">rahul<span>.</span>yadav</a>
+  <nav aria-label="Sections"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<style>
+.hero{padding:72px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center}
+.hero .tag{font-family:var(--mono);font-size:14px;color:var(--accent);margin:0 0 16px}
+.hero h1{font-size:clamp(38px,6.4vw,66px);font-weight:700;letter-spacing:-.02em}
+.hero p.lead{font-size:20px;color:var(--muted);max-width:52ch;margin:20px 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 20px;border-radius:8px;font-weight:500;text-decoration:none;border:1px solid var(--ink);cursor:pointer;font:500 16px var(--body);color:var(--ink);background:transparent}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;font-family:var(--mono);font-size:14px;line-height:1.9}
+.card .k{color:var(--muted);display:inline-block;min-width:78px}.card .v{color:var(--ink)}
+.card .dots{display:flex;gap:6px;margin-bottom:12px}.card .dots i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+@media (max-width:760px){.hero .wrap{grid-template-columns:1fr}.hero{padding-top:44px}}
+</style>
+<section class="hero" id="top"><div class="wrap">
+  <div>
+    <p class="tag">.NET full-stack developer</p>
+    <h1>Hi, I'm Rahul Kumar Yadav. I build fast, scalable .NET and Angular applications.</h1>
+    <p class="lead">Three and a half years of building enterprise web apps with .NET Core, Angular and SQL Server: legacy migrations, faster queries and interfaces that load quickly.</p>
+    <div class="btns"><a class="btn primary" href="#projects">See my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+  </div>
+  <div class="card" aria-label="Profile summary">
+    <div class="dots"><i></i><i></i><i></i></div>
+    <div><span class="k">name</span><span class="v">Rahul Kumar Yadav</span></div>
+    <div><span class="k">role</span><span class="v">Software Engineer</span></div>
+    <div><span class="k">company</span><span class="v">Infosys</span></div>
+    <div><span class="k">stack</span><span class="v">.NET Core, Angular, SQL</span></div>
+    <div><span class="k">location</span><span class="v">Hyderabad, India</span></div>
+  </div>
+</div></section>
+
+<style>
+.sec{padding:56px 0;border-top:1px solid var(--line)}
+.sec .head{display:flex;align-items:baseline;gap:16px;margin-bottom:28px}
+.sec .num{font-family:var(--mono);font-size:14px;color:var(--accent)}
+.sec h2{font-size:clamp(28px,4vw,40px);font-weight:700}
+.about{display:grid;grid-template-columns:2fr 1fr;gap:48px}
+.about p{margin:0 0 16px;max-width:62ch}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:12px;align-content:start}
+.facts li{padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:10px;font-size:15px}
+.facts b{display:block;font-family:var(--display);font-size:26px;color:var(--accent)}
+@media (max-width:760px){.about{grid-template-columns:1fr;gap:28px}}
+</style>
+<section class="sec" id="about"><div class="wrap">
+  <div class="head"><span class="num">01</span><h2>About</h2></div>
+  <div class="about">
+    <div>
+      <p>I'm a software engineer with 3.5 years of experience building scalable web applications with .NET Core, ASP.NET API, Angular and SQL Server.</p>
+      <p>I enjoy the hard parts of enterprise software: migrating legacy systems, tuning slow queries and making large interfaces load quickly. I've used the Repository and CQRS patterns, and I chose Dapper over Entity Framework where raw query speed mattered.</p>
+      <p>I'm now exploring DevOps practices, cloud technologies and newer frameworks while deepening my .NET and Angular skills.</p>
+    </div>
+    <ul class="facts">
+      <li><b>3.5 yrs</b>building web applications</li>
+      <li><b>EF to Dapper</b>migration of the Batch Record Management System</li>
+      <li><b>Angular 16 to 18</b>across production projects</li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.skills .group{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}
+.skills h3{font-size:19px;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{font-family:var(--mono);font-size:13px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+</style>
+<section class="sec" id="skills"><div class="wrap">
+  <div class="head"><span class="num">02</span><h2>Skills</h2></div>
+  <div class="skills">
+    <div class="group"><h3>Languages</h3><ul class="chips"><li>C#</li><li>TypeScript</li><li>JavaScript</li><li>Python</li></ul></div>
+    <div class="group"><h3>Backend</h3><ul class="chips"><li>.NET Core</li><li>.NET 8</li><li>ASP.NET API</li><li>Microservices</li><li>WPF</li><li>iText 8</li></ul></div>
+    <div class="group"><h3>Frontend</h3><ul class="chips"><li>Angular 16 to 18</li><li>TypeScript</li><li>Lazy loading</li><li>Role-based navigation</li></ul></div>
+    <div class="group"><h3>Data</h3><ul class="chips"><li>SQL Server</li><li>Entity Framework</li><li>Dapper</li><li>Query optimization</li></ul></div>
+    <div class="group"><h3>Patterns</h3><ul class="chips"><li>Repository</li><li>CQRS</li><li>RESTful APIs</li></ul></div>
+    <div class="group"><h3>Tools and process</h3><ul class="chips"><li>Visual Studio 2022</li><li>VS Code</li><li>Git</li><li>GitHub</li><li>Postman</li><li>IIS</li><li>Azure DevOps basics</li><li>Agile</li></ul></div>
+  </div>
+</div></section>
+
+<style>
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.proj .label{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.proj h3{font-size:23px}
+.proj p{margin:0;color:var(--muted);font-size:16px}
+.proj ul.pts{margin:0;padding-left:18px;color:var(--muted);font-size:15px;display:grid;gap:6px}
+.proj .chips{margin-top:auto}
+</style>
+<section class="sec" id="projects"><div class="wrap">
+  <div class="head"><span class="num">03</span><h2>Projects</h2></div>
+  <div class="projects">
+    <article class="proj">
+      <span class="label">Batch Record Management · Aug 2024 to Dec 2025</span>
+      <h3>BRMS v2.0</h3>
+      <p>A document-workflow system for batch records, rebuilt from scratch for speed.</p>
+      <ul class="pts"><li>Started from scratch on Dapper, with significant gains in performance and database operations.</li><li>Designed the full RESTful API and the Angular components for the end-to-end document workflow.</li><li>Built a VSTO Word add-in that prepares documents and saves them to the application server.</li><li>Added secure saving with an e-sign popup that validates credentials through the API.</li></ul>
+      <ul class="chips"><li>.NET Core 8</li><li>Angular 17</li><li>Dapper</li><li>SQL Server</li><li>VSTO</li></ul>
+    </article>
+    <article class="proj">
+      <span class="label">Batch Record Management · Mar 2023 to Apr 2024</span>
+      <h3>BRMS v1.0</h3>
+      <p>The first version of the batch record system, focused on the dashboard and large data sets.</p>
+      <ul class="pts"><li>Built the dashboard APIs and Angular components, tuned for performance and responsiveness.</li><li>Improved table rendering for large datasets, cutting load time.</li><li>Wrote a generic method for dynamic record counts across tabs, removing redundant queries.</li><li>Added a direct-to-printer API and role-based navigation with access control.</li></ul>
+      <ul class="chips"><li>.NET Core 3.1/5</li><li>Angular 16</li><li>Entity Framework</li><li>SQL Server</li><li>Java</li></ul>
+    </article>
+    <article class="proj">
+      <span class="label">Airline application · Jan 2026 to present</span>
+      <h3>Airline Navigator UI</h3>
+      <p>High-performance Angular UI for a mission-critical airline application at Infosys.</p>
+      <ul class="pts"><li>Developed and improved the Angular interface for a smooth user experience.</li><li>Optimized the front end with lazy loading and component-level improvements.</li><li>Delivered UI features for the Schedule Change module in an Agile team.</li></ul>
+      <ul class="chips"><li>Angular</li><li>.NET</li><li>C#</li><li>TypeScript</li></ul>
+    </article>
+    <article class="proj">
+      <span class="label">Audree Infotech</span>
+      <h3>Sample Management System</h3>
+      <p>A sample tracking module with advanced filtering.</p>
+      <ul class="pts"><li>Built the tracking module and its filters to speed up data retrieval.</li><li>Found and fixed database bottlenecks by optimizing the SQL Server schema and rewriting complex queries.</li></ul>
+      <ul class="chips"><li>.NET Core</li><li>Angular</li><li>SQL Server</li></ul>
+    </article>
+    <article class="proj">
+      <span class="label">Personal project</span>
+      <h3>Real-time chat application</h3>
+      <p>A full-stack chat system with secure sign-in and private messaging.</p>
+      <ul class="pts"><li>Used SignalR with a .NET Core backend to push live updates without page refreshes.</li><li>Built a responsive Angular front end that works across devices.</li><li>Secured users with ASP.NET Core Identity.</li></ul>
+      <ul class="chips"><li>.NET Core</li><li>SignalR</li><li>Angular</li><li>SQL Server</li><li>ASP.NET Core Identity</li></ul>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.timeline>li{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.timeline>li:first-child{padding-top:0}
+.timeline .when{font-family:var(--mono);font-size:14px;color:var(--muted)}
+.timeline h3{font-size:20px;margin-bottom:6px}
+.timeline .org{color:var(--accent);font-size:15px;margin:0 0 8px}
+.timeline p{margin:0;color:var(--muted);max-width:66ch}
+.timeline ul{margin:0;padding-left:18px;color:var(--muted);display:grid;gap:6px;max-width:66ch;font-size:16px}
+@media (max-width:640px){.timeline>li{grid-template-columns:1fr;gap:6px}}
+</style>
+<section class="sec" id="experience"><div class="wrap">
+  <div class="head"><span class="num">04</span><h2>Experience</h2></div>
+  <ol class="timeline">
+    <li><span class="when">Jan 2026 to present</span><div><h3>Associate Consultant</h3><p class="org">Infosys</p>
+      <ul><li>Build Angular interfaces for a mission-critical airline application.</li><li>Improve page load time and responsiveness with lazy loading and component-level optimization.</li><li>Deliver Schedule Change module features in an Agile team.</li></ul></div></li>
+    <li><span class="when">Aug 2022 to Dec 2025</span><div><h3>Software Engineer</h3><p class="org">Audree Infotech Pvt Ltd, Hyderabad</p>
+      <ul><li>Led the migration of the Batch Record Management System (BRMS) from Entity Framework to Dapper, improving query performance and responsiveness.</li><li>Used Angular lazy loading to cut initial load times for a large user base.</li><li>Built a direct-to-printer API that streamlined workflows and cut print time.</li><li>Implemented role-based navigation and access control.</li><li>Built a sample tracking module and resolved SQL Server performance bottlenecks.</li></ul></div></li>
+  </ol>
+</div></section>
+
+<style>
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.edu .box{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px}
+.edu h3{font-size:20px;margin-bottom:12px}
+.edu ul{margin:0;padding-left:18px;color:var(--muted);display:grid;gap:8px;font-size:16px}
+.edu .meta{margin:0 0 4px;color:var(--muted);font-size:15px}
+.edu a{color:var(--accent)}
+</style>
+<section class="sec" id="education"><div class="wrap">
+  <div class="head"><span class="num">05</span><h2>Education and achievements</h2></div>
+  <div class="edu">
+    <div class="box"><h3>Education</h3>
+      <p class="meta"><b>B.Tech, Electronics and Computer Engineering</b></p>
+      <p class="meta">JB Institute of Engineering and Technology, Hyderabad</p>
+      <p class="meta">2018 to 2022</p>
+    </div>
+    <div class="box"><h3>Certification</h3>
+      <p class="meta"><b>SQL Basic</b></p>
+    </div>
+    <div class="box"><h3>Achievements</h3>
+      <ul>
+        <li>Led a critical migration to a more scalable, maintainable architecture.</li>
+        <li>Sped up the application with Angular lazy loading and faster data access.</li>
+        <li>Cut print time with a direct-to-printer API.</li>
+        <li>Automated routine business operations, saving the team manual effort every week.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.contact{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start}
+.contact p{margin:0 0 20px;max-width:50ch;color:var(--muted);font-size:19px}
+.mail{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.mail code{font-family:var(--mono);font-size:16px;padding:12px 16px;background:var(--surface);border:1px solid var(--line);border-radius:8px}
+footer{padding:32px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:760px){.contact{grid-template-columns:1fr;gap:28px}}
+</style>
+<section class="sec" id="contact"><div class="wrap">
+  <div class="head"><span class="num">06</span><h2>Contact</h2></div>
+  <div class="contact">
+    <div>
+      <p>I'm happy to talk about .NET and Angular projects, new roles or collaborations. Email is the fastest way to reach me.</p>
+      <div class="mail"><code id="email">rahulxdotnet@gmail.com</code><button class="btn primary" id="copy" type="button">Copy email</button></div>
+    </div>
+    <p style="margin:0">Based in Hyderabad, Telangana, India.</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap">Rahul Kumar Yadav · .NET full-stack developer</div></footer>
+
+<script>
+(function(){
+  var b=document.getElementById('copy'),e=document.getElementById('email');
+  b.addEventListener('click',function(){
+    var done=function(t){b.textContent=t;setTimeout(function(){b.textContent='Copy email'},1800)};
+    try{navigator.clipboard.writeText(e.textContent).then(function(){done('Copied')},function(){done('Select and copy')})}
+    catch(x){done('Select and copy')}
+  });
+})();
+</script>
+</body>
+</html>
